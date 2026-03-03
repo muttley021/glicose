@@ -1,0 +1,1028 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zero Açúcar · 30 receitas que não alteram a glicose</title>
+    <!-- Fontes e CSS base -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: #f6fbf9;
+            color: #1a2e2a;
+            line-height: 1.5;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        .btn {
+            display: inline-block;
+            background: white;
+            color: #0f3d3a;
+            font-weight: 700;
+            text-decoration: none;
+            padding: 16px 36px;
+            border-radius: 60px;
+            font-size: 1.2rem;
+            transition: all 0.2s;
+            box-shadow: 0 10px 20px -8px rgba(0,80,50,0.25);
+            border: none;
+            cursor: pointer;
+            text-align: center;
+        }
+
+        .btn-primary {
+            background: linear-gradient(145deg, #f4b740, #f0a81d);
+            color: #1e3a2f;
+            box-shadow: 0 12px 24px -8px #d49b3cb3;
+        }
+
+        .btn-primary:hover {
+            background: #f0b12b;
+            transform: scale(1.02);
+            box-shadow: 0 20px 30px -8px #b47d2e;
+        }
+
+        .btn-large {
+            font-size: 1.3rem;
+            padding: 18px 42px;
+            width: 100%;
+            max-width: 550px;
+        }
+
+        .section-title {
+            font-size: 2.2rem;
+            font-weight: 700;
+            letter-spacing: -0.02em;
+            color: #1d463b;
+            margin-bottom: 3rem;
+            text-align: center;
+            position: relative;
+        }
+        .section-title:after {
+            content: '';
+            display: block;
+            width: 80px;
+            height: 5px;
+            background: #f4b740;
+            border-radius: 8px;
+            margin: 0.75rem auto 0;
+        }
+
+        .hero {
+            background: linear-gradient(125deg, #e5f4ef 0%, #ccede2 100%);
+            padding: 2rem 0 3rem;
+            border-bottom-left-radius: 40px;
+            border-bottom-right-radius: 40px;
+            overflow: hidden;
+        }
+
+        .hero .container {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 30px;
+        }
+
+        .hero-content {
+            flex: 1 1 400px;
+        }
+
+        .hero-image {
+            flex: 1 1 300px;
+            display: flex;
+            justify-content: center;
+        }
+
+        .tag {
+            background: #1e4a40;
+            color: #fbeba2;
+            font-weight: 700;
+            font-size: 0.85rem;
+            padding: 6px 16px;
+            border-radius: 40px;
+            letter-spacing: 1px;
+            display: inline-block;
+            margin-bottom: 1.2rem;
+            border: 1px solid #fad874;
+        }
+
+        .hero-title {
+            font-size: 3.8rem;
+            font-weight: 800;
+            line-height: 1;
+            letter-spacing: -0.02em;
+            color: #12362d;
+        }
+        .title-line1 {
+            display: block;
+            font-weight: 400;
+            font-size: 2rem;
+            color: #1e6a57;
+        }
+        .title-line2 {
+            display: block;
+            font-size: 4rem;
+            background: linear-gradient(130deg, #1d4e41, #123a30);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .hero-subtitle {
+            font-size: 1.35rem;
+            font-weight: 500;
+            color: #1d463b;
+            margin: 1.5rem 0 2rem;
+            max-width: 550px;
+        }
+
+        .hero-stats {
+            display: flex;
+            gap: 2rem;
+            margin: 2rem 0;
+        }
+        .stat-number {
+            font-size: 2rem;
+            font-weight: 800;
+            color: #1b5344;
+            display: block;
+        }
+        .stat-label {
+            font-size: 1rem;
+            color: #2a5e4f;
+        }
+
+        .price-box {
+            background: rgba(255,255,255,0.7);
+            backdrop-filter: blur(4px);
+            display: inline-block;
+            padding: 16px 32px;
+            border-radius: 70px;
+            margin: 20px 0 25px;
+            border: 1px solid #9bc9ba;
+        }
+        .old-price {
+            text-decoration: line-through;
+            color: #8b3c3c;
+            font-weight: 500;
+            margin-right: 18px;
+            font-size: 1.2rem;
+        }
+        .current-price {
+            font-weight: 800;
+            font-size: 2rem;
+            color: #1f5c48;
+        }
+
+        .secure-payment {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            margin-top: 20px;
+            font-weight: 500;
+            color: #1a4a3b;
+        }
+        .secure-payment span {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .ebook-mockup {
+            position: relative;
+            max-width: 380px;
+        }
+        .ebook-cover {
+            width: 100%;
+            border-radius: 32px;
+            box-shadow: 30px 30px 40px -20px #1b4e3f,
+                        0 20px 30px -5px #1e5f4a inset;
+            border: 4px solid #daece3;
+        }
+        .badge {
+            position: absolute;
+            top: -15px;
+            right: -10px;
+            background: #e3533b;
+            color: white;
+            font-weight: 800;
+            padding: 12px 20px;
+            border-radius: 60px;
+            font-size: 1.3rem;
+            transform: rotate(8deg);
+            box-shadow: 0 12px 18px -8px #b13b28;
+        }
+
+        .problem-section {
+            padding: 3rem 0;
+        }
+        .problem-box {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: center;
+            gap: 30px;
+            background: white;
+            border-radius: 60px;
+            padding: 2.5rem 2rem;
+            box-shadow: 0 20px 35px -10px #b6d5cb;
+        }
+        .problem-card {
+            flex: 1 1 240px;
+            text-align: center;
+        }
+        .emoji {
+            font-size: 4rem;
+            margin-bottom: 0.5rem;
+        }
+        .problem-card h3 {
+            font-size: 1.8rem;
+            font-weight: 800;
+            color: #1e5947;
+        }
+        .problem-card p {
+            max-width: 280px;
+            margin: 0 auto;
+            font-weight: 500;
+            color: #2b5d4c;
+        }
+        .arrow {
+            font-size: 3rem;
+            color: #f4b740;
+            font-weight: 300;
+        }
+
+        .benefits {
+            background: #dff2eb;
+            padding: 4rem 0;
+        }
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 28px;
+        }
+        .benefit-card {
+            background: white;
+            border-radius: 36px;
+            padding: 2rem 1.8rem;
+            box-shadow: 0 8px 0 #c0d9d0;
+            transition: 0.15s;
+        }
+        .benefit-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 18px 25px -10px #a6c2b6;
+        }
+        .benefit-icon {
+            font-size: 3rem;
+        }
+
+        .featured-recipes {
+            padding: 4rem 0;
+        }
+        .recipes-slider {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 24px;
+        }
+        .recipe-card {
+            background: white;
+            border-radius: 28px;
+            overflow: hidden;
+            box-shadow: 0 12px 24px -10px #97b7ab;
+        }
+        .recipe-image img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+        }
+        .recipe-info {
+            padding: 20px 18px;
+        }
+        .recipe-info h4 {
+            font-size: 1.3rem;
+            font-weight: 700;
+        }
+        .recipe-meta {
+            display: flex;
+            gap: 16px;
+            margin: 10px 0 8px;
+            font-weight: 600;
+            color: #1e6551;
+        }
+        .recipe-counter {
+            text-align: center;
+            font-size: 1.6rem;
+            font-weight: 800;
+            margin-top: 40px;
+            background: #fcf2cf;
+            padding: 18px;
+            border-radius: 60px;
+            color: #1d4a3c;
+        }
+
+        .testimonials {
+            background: #eafaf4;
+            padding: 4rem 0;
+        }
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 25px;
+        }
+        .testimonial-card {
+            background: white;
+            border-radius: 30px;
+            padding: 2rem 1.5rem;
+            box-shadow: 0 20px 30px -12px #accfc1;
+        }
+        .testimonial-stars {
+            font-size: 1.6rem;
+            margin-bottom: 1rem;
+        }
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-top: 20px;
+        }
+        .testimonial-author img {
+            width: 60px;
+            height: 60px;
+            border-radius: 100px;
+            object-fit: cover;
+            border: 3px solid #f4b740;
+        }
+        .result-badge {
+            background: #1d5a49;
+            color: white;
+            font-size: 0.8rem;
+            padding: 4px 10px;
+            border-radius: 20px;
+            display: inline-block;
+            margin-top: 8px;
+        }
+
+        .substitutions {
+            padding: 4rem 0;
+            background: #f3fcf8;
+        }
+        .table-responsive {
+            overflow-x: auto;
+            border-radius: 32px;
+            background: white;
+            box-shadow: 0 15px 30px -12px #aac6bb;
+        }
+        .subs-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 1rem;
+        }
+        .subs-table th {
+            background: #1d5a49;
+            color: white;
+            padding: 18px 20px;
+            font-weight: 600;
+        }
+        .subs-table td {
+            padding: 16px 20px;
+            border-bottom: 2px solid #d1ede2;
+        }
+        .table-note {
+            margin-top: 1.5rem;
+            font-weight: 600;
+            font-size: 1.15rem;
+        }
+
+        .bonus-section {
+            padding: 3rem 0 4rem;
+        }
+        .bonus-header {
+            text-align: center;
+        }
+        .bonus-tag {
+            background: #e74c2b;
+            color: white;
+            font-weight: 800;
+            padding: 8px 32px;
+            border-radius: 40px;
+            font-size: 1.1rem;
+            display: inline-block;
+            margin-bottom: 0.8rem;
+        }
+        .bonus-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 28px;
+            margin: 3rem 0 2rem;
+        }
+        .bonus-card {
+            background: white;
+            border-radius: 30px;
+            padding: 2.5rem 2rem 2rem;
+            text-align: center;
+            box-shadow: 0 25px 30px -15px #b6d9cb;
+            position: relative;
+        }
+        .bonus-number {
+            font-size: 4rem;
+            font-weight: 800;
+            color: #e5c78c;
+            line-height: 1;
+            margin-bottom: 0.5rem;
+        }
+        .bonus-value {
+            display: inline-block;
+            background: #dcf3ea;
+            padding: 6px 18px;
+            border-radius: 60px;
+            font-weight: 700;
+            color: #1f604b;
+            margin-top: 20px;
+            font-size: 1.1rem;
+        }
+        .bonus-total {
+            background: #2e6857;
+            color: white;
+            font-size: 1.8rem;
+            font-weight: 700;
+            padding: 1.5rem 2rem;
+            border-radius: 60px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 25px;
+        }
+        .bonus-free {
+            background: #f4c550;
+            color: #1d3f32;
+            padding: 8px 28px;
+            border-radius: 40px;
+            font-size: 1.4rem;
+        }
+
+        .vsl-section {
+            background: #0f2c24;
+            padding: 5rem 0;
+            color: white;
+        }
+        .vsl-container {
+            max-width: 900px;
+            margin: 0 auto;
+            text-align: center;
+        }
+        .vsl-container h2 {
+            font-size: 2.5rem;
+            color: #f4b740;
+            margin-bottom: 1.5rem;
+        }
+        .video-wrapper {
+            position: relative;
+            padding-bottom: 56.25%;
+            height: 0;
+            border-radius: 30px;
+            overflow: hidden;
+            box-shadow: 0 30px 40px -15px #00000080;
+            border: 4px solid #f4b740;
+        }
+        .video-wrapper iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+        }
+
+        .timer-section {
+            background: #fcf2cf;
+            padding: 3rem 0;
+            text-align: center;
+        }
+        .timer-box {
+            display: inline-block;
+            background: #1d5a49;
+            color: white;
+            padding: 1.5rem 3rem;
+            border-radius: 60px;
+            box-shadow: 0 15px 0 #0f342b;
+        }
+        .timer-box h3 {
+            font-size: 1.8rem;
+            margin-bottom: 0.5rem;
+            color: #f4b740;
+        }
+        .countdown {
+            display: flex;
+            gap: 30px;
+            justify-content: center;
+            font-size: 2.5rem;
+            font-weight: 800;
+        }
+        .countdown span {
+            background: #0f342b;
+            padding: 15px 25px;
+            border-radius: 30px;
+            min-width: 100px;
+        }
+        .countdown small {
+            display: block;
+            font-size: 0.9rem;
+            font-weight: 400;
+            color: #f4b740;
+        }
+
+        .cta-final {
+            background: linear-gradient(130deg, #1d5e4c, #1a4f3f);
+            padding: 4rem 0;
+            color: white;
+        }
+        .cta-box {
+            background: rgba(255,255,255,0.08);
+            backdrop-filter: blur(8px);
+            border-radius: 60px;
+            padding: 3rem 2.5rem;
+            border: 2px solid #fbd279;
+            text-align: center;
+        }
+        .cta-box h2 {
+            font-size: 2.6rem;
+            font-weight: 800;
+            letter-spacing: -0.02em;
+        }
+        .price-comparison {
+            background: #1b4238;
+            border-radius: 60px;
+            padding: 1.5rem 2rem;
+            margin: 2.5rem 0;
+            font-size: 1.4rem;
+        }
+        .price-detail {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+        .price-through {
+            text-decoration: line-through;
+            opacity: 0.7;
+        }
+        .price-final {
+            font-weight: 800;
+            font-size: 2.4rem;
+            color: #fad467;
+        }
+        .guarantee {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 25px;
+            margin-top: 2.5rem;
+            background: #22624d;
+            padding: 20px 28px;
+            border-radius: 60px;
+        }
+        .pix-info {
+            background: #f4b740;
+            color: #1d3f32;
+            padding: 15px;
+            border-radius: 40px;
+            margin-top: 20px;
+            font-weight: 700;
+        }
+
+        .faq {
+            padding: 4rem 0;
+        }
+        .faq-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px,1fr));
+            gap: 25px;
+        }
+        .faq-item {
+            background: white;
+            border-radius: 28px;
+            padding: 1.8rem;
+            box-shadow: 0 6px 0 #d4eadf;
+        }
+        .faq-question {
+            font-weight: 800;
+            font-size: 1.25rem;
+            margin-bottom: 0.5rem;
+            color: #154e3f;
+        }
+        .faq-answer {
+            color: #2e6352;
+        }
+
+        footer {
+            background: #18362e;
+            color: #d6ece2;
+            padding: 3rem 0 1.5rem;
+            border-top-left-radius: 50px;
+            border-top-right-radius: 50px;
+        }
+        .footer-content {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 30px;
+            margin-bottom: 2rem;
+        }
+        .footer-links a, .footer-social a {
+            color: #efe3b1;
+            text-decoration: none;
+            margin-right: 25px;
+            font-weight: 500;
+        }
+        .footer-bottom {
+            border-top: 1px solid #2f6a58;
+            padding-top: 2rem;
+            font-size: 0.95rem;
+            color: #bbdbc9;
+        }
+
+        @media (max-width: 700px) {
+            .hero-title { font-size: 2.8rem; }
+            .title-line2 { font-size: 3rem; }
+            .btn-large { font-size: 1.1rem; padding: 15px 20px; }
+            .problem-box .arrow { display: none; }
+            .countdown { flex-wrap: wrap; }
+            .countdown span { min-width: 70px; padding: 10px; }
+        }
+    </style>
+</head>
+<body>
+    <!-- TIMER DE URGÊNCIA -->
+    <div class="timer-section">
+        <div class="container">
+            <div class="timer-box">
+                <h3>⏰ OFERTA RELÂMPAGO TERMINA EM:</h3>
+                <div class="countdown" id="countdown">
+                    <span>15 <small>min</small></span>
+                    <span>00 <small>seg</small></span>
+                </div>
+                <p style="margin-top: 15px; font-size: 1.1rem;">Últimas unidades com bônus exclusivos!</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- HERO SECTION -->
+    <header class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <span class="tag">🔥 LANÇAMENTO COM DESCONTO ESPECIAL</span>
+                <h1 class="hero-title">
+                    <span class="title-line1">CHEGA DE VIVER COM MEDO DE COMER!</span>
+                    <span class="title-line2">30 RECEITAS ZERO AÇÚCAR</span>
+                </h1>
+                <h2 class="hero-subtitle">Descubra como comer doces deliciosos SEM alterar sua glicose e SEM gastar fortunas em ingredientes importados</h2>
+                
+                <div class="hero-stats">
+                    <div class="stat"><span class="stat-number">30+</span><span class="stat-label">receitas</span></div>
+                    <div class="stat"><span class="stat-number">2min</span><span class="stat-label">preparo</span></div>
+                    <div class="stat"><span class="stat-number">100%</span><span class="stat-label">zero pico</span></div>
+                </div>
+
+                <div class="price-box">
+                    <span class="old-price">DE R$67,00</span>
+                    <span class="current-price">12x R$5,54 ou R$9,90 à vista</span>
+                </div>
+
+                <a href="https://pay.cakto.com.br/x44rh4w_791060" class="btn btn-primary btn-large" target="_blank" rel="noopener noreferrer">
+                    📥 QUERO MINHAS RECEITAS AGORA
+                </a>
+                
+                <div class="secure-payment">
+                    <span>🔒 pagamento 100% seguro</span>
+                    <span>📲 acesso imediato</span>
+                    <span>⭐ 7 dias de garantia</span>
+                </div>
+                <div class="pix-info">
+                    💰 Pagamento via PIX ou cartão - Aprovação instantânea
+                </div>
+            </div>
+            
+            <div class="hero-image">
+                <div class="ebook-mockup">
+                    <!-- ============================================= -->
+                    <!-- 1️⃣ COLOQUE AQUI A FOTO DA CAPA DO EBOOK -->
+                    <!-- ============================================= -->
+                    <img src="iamgem/ChatGPT Image 1 de mar. de 2026, 12_20_56.png" alt="Capa Ebook Zero Açúcar" class="ebook-cover">
+                    <div class="badge">🔥 -85%</div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- VSL - VÍDEO DE VENDAS -->
+    <section class="vsl-section">
+        <div class="container">
+            <div class="vsl-container">
+                <h2>🍰 ASSISTA E VEJA COMO É FÁCIL</h2>
+                <p style="font-size: 1.3rem; margin-bottom: 2rem;">Receita de bolo de caneca que não altera a glicose (demonstração real)</p>
+                <div class="video-wrapper">
+                    <iframe src="vsl/Bolo de caneca sem leite - juekotakagourmet - ju e kotaka gourmet (720p, h264, youtube).mp4" title="Bolo de caneca sem leite - receita zero açúcar" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SEÇÃO PROBLEMA/SOLUÇÃO -->
+    <section class="problem-section">
+        <div class="container">
+            <div class="problem-box">
+                <div class="problem-card"><div class="emoji">😓</div><h3>ANTES</h3><p>"Descobri a diabetes e pensei: nunca mais como um doce..."</p></div>
+                <div class="arrow">➡️</div>
+                <div class="problem-card"><div class="emoji">😍</div><h3>DEPOIS</h3><p>"Bolo, pudim e até brigadeiro sem medo. Glicose controlada!"</p></div>
+                <div class="arrow">✨</div>
+                <div class="problem-card"><div class="emoji">🩺</div><h3>RESULTADO</h3><p>+ de 2.500 diabéticos e pré-diabéticos já transformaram a rotina</p></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BENEFÍCIOS -->
+    <section class="benefits">
+        <div class="container">
+            <h2 class="section-title">POR QUE ESTE É O EBOOK #1 DO BRASIL?</h2>
+            <div class="benefits-grid">
+                <div class="benefit-card"><div class="benefit-icon">⏱️</div><h3>2 minutos</h3><p>Bolos de caneca e receitas de micro-ondas para a vontade de doce urgente.</p></div>
+                <div class="benefit-card"><div class="benefit-icon">🛒</div><h3>mercado do bairro</h3><p>Nada de ingredientes importados. Farinha de coco, xilitol, ovos... tudo simples.</p></div>
+                <div class="benefit-card"><div class="benefit-icon">📊</div><h3>glicose estável</h3><p>Receitas desenvolvidas por nutricionista e testadas por diabéticos tipo 1 e 2.</p></div>
+                <div class="benefit-card"><div class="benefit-icon">👶</div><h3>iniciantes</h3><p>Passo a passo com medidas de xícara. Até quem nunca cozinhou consegue.</p></div>
+                <div class="benefit-card"><div class="benefit-icon">💰</div><h3>menos de R$0,33/receita</h3><p>Cada receita custa menos que uma bala. Leve 30 por menos de 10 reais.</p></div>
+                <div class="benefit-card"><div class="benefit-icon">📱</div><h3>suporte humanizado</h3><p>Tire dúvidas no direct ou e-mail. Queremos você na cozinha.</p></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- RECEITAS EM DESTAQUE -->
+    <section class="featured-recipes">
+        <div class="container">
+            <h2 class="section-title">🍽️ RECEITAS QUE VOCÊ VAI AMAR</h2>
+            <div class="recipes-slider">
+                <!-- 2️⃣ BOLO DE CANECA -->
+                <div class="recipe-card">
+                    <div class="recipe-image">
+                        <!-- ============================================= -->
+                        <!-- COLOQUE AQUI A FOTO DO BOLO DE CANECA -->
+                        <!-- ============================================= -->
+                        <img src="iamgem/9c6a36be79484c6c76c9f9b3741b5ed6 (1).avif" alt="Bolo de Caneca">
+                    </div>
+                    <div class="recipe-info">
+                        <h4>Bolo de caneca chocolate</h4>
+                        <div class="recipe-meta">
+                            <span>⏱️ 2min</span>
+                            <span>🔥 178 kcal</span>
+                        </div>
+                        <p>fofinho, sem açúcar e sem culpa.</p>
+                    </div>
+                </div>
+
+                <!-- 3️⃣ PUDIM ZERO -->
+                <div class="recipe-card">
+                    <div class="recipe-image">
+                        <!-- ============================================= -->
+                        <!-- COLOQUE AQUI A FOTO DO PUDIM ZERO -->
+                        <!-- ============================================= -->
+                        <img src="iamgem/images.jpg" alt="Pudim Zero">
+                    </div>
+                    <div class="recipe-info">
+                        <h4>Pudim de leite condensado zero</h4>
+                        <div class="recipe-meta">
+                            <span>⏱️ 40min</span>
+                            <span>🔥 198 kcal</span>
+                        </div>
+                        <p>com calda de caramelo sem açúcar.</p>
+                    </div>
+                </div>
+
+                <!-- 4️⃣ BRIGADEIRO ZERO -->
+                <div class="recipe-card">
+                    <div class="recipe-image">
+                        <!-- ============================================= -->
+                        <!-- COLOQUE AQUI A FOTO DO BRIGADEIRO ZERO -->
+                        <!-- ============================================= -->
+                        <img src="iamgem/download.jpg" alt="Brigadeiro Zero">
+                    </div>
+                    <div class="recipe-info">
+                        <h4>Brigadeiro zero</h4>
+                        <div class="recipe-meta">
+                            <span>⏱️ 8min</span>
+                            <span>🔥 95 kcal</span>
+                        </div>
+                        <p>enrolado ou de colher, o clássico liberado.</p>
+                    </div>
+                </div>
+
+                <!-- 5️⃣ PÃO LOW CARB -->
+                <div class="recipe-card">
+                    <div class="recipe-image">
+                        <!-- ============================================= -->
+                        <!-- COLOQUE AQUI A FOTO DO PÃO LOW CARB -->
+                        <!-- ============================================= -->
+                        <img src="iamgem/download (1).jpg" alt="Pão Low Carb">
+                    </div>
+                    <div class="recipe-info">
+                        <h4>Pão de frigideira low carb</h4>
+                        <div class="recipe-meta">
+                            <span>⏱️ 5min</span>
+                            <span>🔥 150 kcal</span>
+                        </div>
+                        <p>café da manhã sem pico glicêmico.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="recipe-counter"><span>➕ E MAIS 26 RECEITAS — INCLUINDO SALGADAS E SOPAS</span></div>
+        </div>
+    </section>
+
+    <!-- DEPOIMENTOS COM FOTOS REAIS -->
+    <section class="testimonials">
+        <div class="container">
+            <h2 class="section-title">❤️ RESULTADOS REAIS DE QUEM COMPROU</h2>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+                    <p>"Pré-diabética, achei que nunca mais comeria doce. Esse ebook me devolveu a alegria. Bolo de caneca toda santa noite e glicose 98!"</p>
+                    <div class="testimonial-author">
+                        <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Ana J.">
+                        <div>
+                            <strong>Ana J.</strong>
+                            <span>pré-diabetes</span>
+                            <div class="result-badge">Glicose: 210 → 98</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+                    <p>"Meu pai é diabético há 30 anos. Ele comeu pudim depois de décadas e chorou de emoção. Valeu cada centavo, Mariana!"</p>
+                    <div class="testimonial-author">
+                        <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Carlos M.">
+                        <div>
+                            <strong>Carlos M.</strong>
+                            <span>filho cuidador</span>
+                            <div class="result-badge">HbA1c: 9.2 → 6.8</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+                    <p>"Nunca tinha cozinhado nada. A receita do pão de frigideira ficou idêntica ao pão de verdade. Tô chocada."</p>
+                    <div class="testimonial-author">
+                        <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Juliana">
+                        <div>
+                            <strong>Juliana</strong>
+                            <span>iniciante total</span>
+                            <div class="result-badge">perdeu 7kg em 1 mês</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+                    <p>"Minha glicose em jejum vivia alta. Com as receitas de café da manhã do ebook, estabilizou em 105. Recomendo!"</p>
+                    <div class="testimonial-author">
+                        <img src="https://randomuser.me/api/portraits/men/75.jpg" alt="Marcos">
+                        <div>
+                            <strong>Marcos</strong>
+                            <span>tipo 2</span>
+                            <div class="result-badge">glicose: 180 → 105</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <p style="text-align: center; margin-top: 2rem; font-size: 1.2rem; font-weight: 600;">✨ +2.500 clientes satisfeitos ✨</p>
+        </div>
+    </section>
+
+    <!-- TABELA DE SUBSTITUIÇÕES -->
+    <section class="substitutions">
+        <div class="container">
+            <h2 class="section-title">🔄 TABELA PRÁTICA DE SUBSTITUIÇÕES</h2>
+            <div class="table-responsive">
+                <table class="subs-table">
+                    <thead><tr><th>Ingrediente comum</th><th>Substituto zero açúcar</th><th>Onde achar</th></tr></thead>
+                    <tbody>
+                        <tr><td>Açúcar refinado</td><td>Xilitol / Eritritol (mesma medida)</td><td>mercado (setor diet/orgânico)</td></tr>
+                        <tr><td>Farinha de trigo</td><td>Farinha de amêndoas + fibra de psyllium</td><td>lojas naturais / mercado</td></tr>
+                        <tr><td>Leite condensado</td><td>Leite condensado zero (Mococa/Linea)</td><td>mercados grandes</td></tr>
+                        <tr><td>Chocolate ao leite</td><td>Chocolate 70% cacau ou 100%</td><td>qualquer supermercado</td></tr>
+                        <tr><td>Leite de vaca</td><td>Leite de coco / amêndoas sem açúcar</td><td>seção de veganos</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="table-note">📌 BÔNUS: no ebook você encontra tabela completa com 25 substituições + marcas recomendadas.</p>
+        </div>
+    </section>
+
+    <!-- BÔNUS EXCLUSIVOS -->
+    <section class="bonus-section">
+        <div class="container">
+            <div class="bonus-header"><span class="bonus-tag">🔥 BÔNUS EXCLUSIVOS (últimas unidades)</span><h2 class="section-title">VOCÊ LEVA TUDO ISSO</h2></div>
+            <div class="bonus-grid">
+                <div class="bonus-card"><div class="bonus-number">01</div><h3>lista de compras</h3><p>PDF para imprimir e ir no mercado sem esquecer nada.</p><span class="bonus-value">R$19,90</span></div>
+                <div class="bonus-card"><div class="bonus-number">02</div><h3>cardápio 7 dias</h3><p>café, almoço, lanche e jantar para manter a glicose baixa.</p><span class="bonus-value">R$29,90</span></div>
+                <div class="bonus-card"><div class="bonus-number">03</div><h3>mini vídeo-aulas</h3><p>acesso a 3 receitas em vídeo (bolo, pudim, pão).</p><span class="bonus-value">R$47,00</span></div>
+            </div>
+            <div class="bonus-total"><span>Total bônus: R$96,80</span><span class="bonus-free">✚ VOCÊ LEVA DE GRAÇA</span></div>
+        </div>
+    </section>
+
+    <!-- CTA FINAL -->
+    <section class="cta-final">
+        <div class="container">
+            <div class="cta-box">
+                <h2>🚀 CHEGOU SUA VEZ DE COMER DOCE SEM MEDO!</h2>
+                <p style="font-size:1.4rem">30 receitas + 3 bônus + tabela de substituições + suporte</p>
+                <div class="price-comparison">
+                    <div class="price-detail"><span>Valor total (ebook + bônus):</span> <span class="price-through">R$ 143,80</span></div>
+                    <div class="price-detail"><span>Hoje apenas:</span> <span class="price-final">12x R$5,54</span></div>
+                    <div class="price-detail"><span>ou R$9,90 à vista no PIX</span></div>
+                </div>
+                <a href="https://pay.cakto.com.br/x44rh4w_791060" class="btn btn-primary btn-large pulse" target="_blank" rel="noopener noreferrer">
+                    📥 QUERO ACESSO IMEDIATO
+                </a>
+                <div class="guarantee">
+                    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='70' height='70' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='48' fill='%23f4d03f' stroke='%231f4f3d' stroke-width='5'/%3E%3Ctext x='20' y='70' font-size='38' fill='%23123f32' font-weight='bold'%3E7%3C/text%3E%3C/svg%3E" alt="7 dias" style="width:70px">
+                    <div><strong style="font-size:1.5rem">Garantia incondicional de 7 dias</strong><br>se não gostar, devolvemos 100% do dinheiro sem perguntas.</div>
+                </div>
+                <p style="margin-top: 20px; font-size: 1.1rem;">🔒 Pagamento 100% seguro processado pela Cakto</p>
+                <div class="pix-info" style="background: #1d5a49; color: white;">
+                    💳 Aceitamos cartão de crédito, débito e PIX - Aprovação na hora!
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq">
+        <div class="container">
+            <h2 class="section-title">❓ PERGUNTAS FREQUENTES</h2>
+            <div class="faq-grid">
+                <div class="faq-item"><div class="faq-question">🩺 funciona para pré-diabéticos?</div><div class="faq-answer">Sim, as receitas são desenvolvidas para qualquer pessoa que precise controlar a glicose, inclusive resistência à insulina.</div></div>
+                <div class="faq-item"><div class="faq-question">😰 e se eu não souber cozinhar?</div><div class="faq-answer">As receitas são passo a passo, com medidas em xícaras. Até criança consegue. E temos suporte.</div></div>
+                <div class="faq-item"><div class="faq-question">💰 como recebo o ebook?</div><div class="faq-answer">Após a confirmação do pagamento, você recebe o PDF e bônus no e-mail. Acesso vitalício.</div></div>
+                <div class="faq-item"><div class="faq-question">🔄 posso pedir reembolso?</div><div class="faq-answer">Claro, 7 dias de garantia. Se não atender, devolvemos 100% do seu dinheiro.</div></div>
+                <div class="faq-item"><div class="faq-question">🛒 ingredientes caros?</div><div class="faq-answer">Usamos ingredientes simples: xilitol, farinha de coco, ovos, creme de leite – tudo no mercado de bairro.</div></div>
+                <div class="faq-item"><div class="faq-question">📱 como tiro dúvidas?</div><div class="faq-answer">Suporte direto no Instagram @receitaszeroacucar e e-mail em até 2h.</div></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info"><h4>📘 Ebook Zero Açúcar</h4><p>30 receitas • nutrição funcional</p></div>
+                <div class="footer-links"><a href="#">termos de uso</a><a href="#">privacidade</a><a href="#">contato</a></div>
+                <div class="footer-social"><a href="#">📷 instagram</a><a href="#">📧 ajuda</a></div>
+            </div>
+            <div class="footer-bottom"><p>© 2025 – Zero Açúcar. Todos os direitos reservados.</p><p class="disclaimer">Este produto não substitui orientação médica. Consulte seu endocrinologista.</p></div>
+        </div>
+    </footer>
+
+    <script>
+        function startCountdown(minutes = 15) {
+            const countdownEl = document.getElementById('countdown');
+            if (!countdownEl) return;
+            
+            let time = minutes * 60;
+            
+            function updateTimer() {
+                const mins = Math.floor(time / 60);
+                const secs = time % 60;
+                
+                countdownEl.innerHTML = `
+                    <span>${mins.toString().padStart(2, '0')} <small>min</small></span>
+                    <span>${secs.toString().padStart(2, '0')} <small>seg</small></span>
+                `;
+                
+                if (time > 0) {
+                    time--;
+                    setTimeout(updateTimer, 1000);
+                } else {
+                    countdownEl.innerHTML = '<span>PROMOÇÃO ENCERRADA</span>';
+                }
+            }
+            
+            updateTimer();
+        }
+
+        document.addEventListener('DOMContentLoaded', function() {
+            startCountdown(15);
+        });
+    </script>
+</body>
+</html>
